@@ -1,4 +1,21 @@
+Desenvolvedor focado em construir soluções eficientes.
 
+---
+
+### 📊 Status de Desenvolvedor
+<div align="center">
+  <img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NathanMatheus-dev&theme=github_dark" />
+ 
+</div>
+
+---
+
+### 📈 Sequência de Commits (Streak)
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=NathanMatheus-dev&theme=dark&background=000000&fire=ffffff&ring=ffffff&currStreakLabel=ffffff" />
+</div>
+
+---
 
 
 ### 🛠️ Tecnologias
